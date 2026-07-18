@@ -1,0 +1,13 @@
+train: D:/GIAM_SAT_CON_TRUNG_3/CON_TRUNG 3.v1i.yolo26/train/images
+val: D:/GIAM_SAT_CON_TRUNG_3/CON_TRUNG 3.v1i.yolo26/valid/images
+test: D:/GIAM_SAT_CON_TRUNG_3/CON_TRUNG 3.v1i.yolo26/test/images
+
+nc: 1
+names: ['Con_trung']
+
+roboflow:
+  workspace: nguyns-workspace-mfztt
+  project: con_trung-3
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/nguyns-workspace-mfztt/con_trung-3/dataset/1
